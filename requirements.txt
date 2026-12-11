@@ -1,0 +1,8 @@
+# Text-to-SQL QLoRA: dependencies (needs a CUDA GPU, e.g. Colab/Kaggle T4)
+torch>=2.1
+transformers>=4.45
+peft>=0.12
+bitsandbytes>=0.43
+accelerate>=0.33
+datasets>=2.20
+gdown>=5.0

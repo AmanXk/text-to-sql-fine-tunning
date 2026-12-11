@@ -1,0 +1,14 @@
+# data and model artifacts (too large for git)
+spider/
+spider.zip
+out/
+qlora_adapter/
+adapter.zip
+
+# python / notebook noise
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+
+# secrets
+.env
